@@ -15,7 +15,7 @@ Format conventions (keep consistent when adding rules):
 ## Overview
 - glossary: snyk-apps-demo = example Node.js / TypeScript / Express / EJS Snyk App that shows the OAuth 2.0 install flow, scoped API calls (V1 and REST), and a dummy admin view. It is a teaching/demo repository, not a Polaris-deployed service.
 - glossary: Snyk App = OAuth 2.0 integration that receives scoped access to the Snyk API after consent. Public docs: https://docs.snyk.io/snyk-api/snyk-apps
-- Owner: `@snyk/platformeng_identity-tenancy`; Slack [#ask-platform-engineering](https://snyk.slack.com/archives/C08LCKLSPLZ). Prefer `@identity-tenancy-oncall` for inbound asks.
+- glossary: owner = `@snyk/platformeng_identity-tenancy`; Slack [#ask-platform-engineering](https://snyk.slack.com/archives/C08LCKLSPLZ). Prefer `@identity-tenancy-oncall` for inbound asks.
 
 ## Layout
 - glossary: `src/index.ts` = process entry; loads `.env`, constructs `App` with controllers, listens on `config.port` (default 3000).
@@ -27,7 +27,7 @@ Format conventions (keep consistent when adding rules):
 - glossary: `config/default.json` = API/app base URLs, OAuth paths, port.
 - glossary: `docs/` = `api-flow.md` (OAuth/API reference) and `demo-app-flow.md` (user vs admin walkthrough).
 - glossary: `tests/` = Jest tests (unit under `tests/src/`, helpers under `tests/helper/`).
-- never: commit `.env` or the local lowdb data file — they hold client secrets and tokens.
+- never: commit `.env` or the local lowdb data file `db/db.json` (ignored via `db/*`) — they hold client secrets and tokens.
 
 ## Running locally
 - when: first-time setup — do: use Node matching `.nvmrc` (16.14.2), then `npm ci`.

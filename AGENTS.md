@@ -13,7 +13,7 @@ Format conventions (keep consistent when adding rules):
 -->
 
 ## Overview
-- glossary: snyk-apps-demo = example Node.js / TypeScript / Express / EJS Snyk App that shows the OAuth 2.0 install flow, scoped API calls (V3 and REST), and a dummy admin view. It is a teaching/demo repository, not a Polaris-deployed service.
+- glossary: snyk-apps-demo = example Node.js / TypeScript / Express / EJS Snyk App that shows the OAuth 2.0 install flow, scoped API calls (V1 and REST), and a dummy admin view. It is a teaching/demo repository, not a Polaris-deployed service.
 - glossary: Snyk App = OAuth 2.0 integration that receives scoped access to the Snyk API after consent. Public docs: https://docs.snyk.io/snyk-api/snyk-apps
 - Owner: `@snyk/platformeng_identity-tenancy`; Slack [#ask-platform-engineering](https://snyk.slack.com/archives/C08LCKLSPLZ). Prefer `@identity-tenancy-oncall` for inbound asks.
 

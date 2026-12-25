@@ -24,7 +24,7 @@ dotenv.config({ path: path.join(__dirname, '../.env') });
  * @param {Controller[]} controllers Array of controllers used by different routes
  * @param {Number} port Port for the app to listen to. The config package is used to
  * load the port based on the NODE_ENV that is set. It uses the default.json file
- * in the config directry by default
+ * in the config directory by default
  */
 new App(
   [

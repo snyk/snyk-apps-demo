@@ -6,9 +6,9 @@ import { API_BASE } from '../../../app';
 import config from 'config';
 
 /**
- * This functions calls the Snyk API to refresh the auth token, using the existing
+ * This function calls the Snyk API to refresh the auth token, using the existing
  * refresh token from the database. The request is same as getting the token the
- * first type but the grant type is different as you see from the query string used.
+ * first time but the grant type is different as you see from the query string used.
  * @param {String} refreshToken required to refresh the user auth token when it expires
  * @returns Promise that will return data or throw an error
  */

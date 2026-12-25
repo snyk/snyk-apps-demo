@@ -5,7 +5,7 @@ import { Envars } from '../../types';
  * Small class used to encrypt data with an encryption secret
  * The class has two members
  * 1. secret: Key used to encrypt data
- * 2. cryptr: Instace of the Cryptr library
+ * 2. cryptr: Instance of the Cryptr library
  */
 export class EncryptDecrypt {
   private secret: string;
@@ -21,7 +21,7 @@ export class EncryptDecrypt {
   /**
    * Function used to encrypt data
    * @param {String} message to be encrypted
-   * @returns {String} encrypter message
+   * @returns {String} encrypted message
    */
   public encryptString(message: string): string {
     return this.cryptr.encrypt(message);

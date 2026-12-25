@@ -21,7 +21,7 @@ type Params = {
  *
  * Please note that the PKCE (https://datatracker.ietf.org/doc/html/rfc7636)
  * and state params are required for Snyk Apps authorization. As such the
- * state and pkce configuration for the passport OAAuth2Strategy have been
+ * state and pkce configuration for the passport OAuth2Strategy have been
  * set to true.
  *
  * @returns passport OAuth2Strategy.
@@ -31,7 +31,7 @@ export function getOAuth2(): OAuth2Strategy {
    * All the required values are read from environmental variables
    * as these values are to be kept confidential
    * 1. clientID: The client of the Snyk app you created
-   * 2. clientSecret: The client secret of the the Snyk app you created
+   * 2. clientSecret: The client secret of the Snyk app you created
    * 3. callbackURL: The callback URL for your Snyk app
    */
   const clientID = process.env[Envars.ClientId] as string;
